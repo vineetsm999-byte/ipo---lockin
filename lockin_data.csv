@@ -1,4 +1,7 @@
 Type,Listing Date,Name,1M Date,1M Qty,3M Date,3M Qty
+Mainboard,2026-12-30,Krishna Buildspace Ltd.,2027-01-26,1485000,2027-03-27,1485000
+Mainboard,2026-12-30,Sagar Defence Engineering Ltd.,2027-01-26,76952708,2027-03-27,76952744
+Mainboard,2026-12-30,Supreet Chemicals Ltd.,2027-01-26,4225346,2027-03-27,4225357
 Mainboard,2026-12-28,Anjali Labtech Ltd.,2027-01-21,3061217,2027-03-22,3061230
 SME,2026-12-28,Apar Advertisers Ltd.,2027-01-21,355200,2027-03-22,355200
 Mainboard,2026-12-24,Appl Containers Ltd.,2027-01-20,561750,2027-03-21,561750
@@ -32,27 +35,27 @@ Mainboard,2026-12-08,Matangi Rubber Ltd.,2027-01-02,1091544,2027-03-03,1091546
 Mainboard,2026-12-03,Foodlink F&B Holdings (India) Ltd.,2026-12-30,4249741,2027-02-28,4249742
 Mainboard,2026-11-27,Mahanadi Coalfields Ltd.,2026-12-24,84384127,2027-02-22,84384128
 SME,2026-11-27,Watrana Rentals Ltd.,2026-12-26,693600,2027-02-24,692400
-Mainboard,2026-11-26,Crystal Crop Protection Ltd.,2027-02-20,2499360,,
+Mainboard,2026-11-26,Crystal Crop Protection Ltd.,2026-12-22,2499348,2027-02-20,2499360
 SME,2026-11-06,HGS (India) Ltd.,2026-12-03,408000,2027-02-01,405600
 SME,2026-11-06,Johnsoncab Electricals Ltd.,2026-12-05,397200,2027-02-03,397800
 SME,2026-11-06,Maxwell Engineering Solutions Ltd.,2026-12-03,510400,2027-02-01,513600
 SME,2026-11-06,Vectras Enprocon Ltd.,2026-12-04,719400,2027-02-02,719400
-Mainboard,2026-11-05,Bombay Coated & Special Steels Ltd.,2027-01-31,3298750,,
+Mainboard,2026-11-05,Bombay Coated & Special Steels Ltd.,2026-12-02,3298750,2027-01-31,3298750
 SME,2026-11-04,Carver Roboweld Ltd.,2026-12-01,496000,2027-01-30,500800
-Mainboard,2026-11-04,M.K.Sons Fine Jewels Ltd.,2027-01-30,2550001,,
-Mainboard,2026-11-03,BLS Polymers Ltd.,2027-01-27,2550000,,
-Mainboard,2026-11-03,SFC Environmental Technologies Ltd.,2026-11-28,3034230,2027-01-27,3034230
+Mainboard,2026-11-04,M.K.Sons Fine Jewels Ltd.,2026-12-01,2549999,2027-01-30,2550001
+Mainboard,2026-11-03,BLS Polymers Ltd.,2026-11-28,2550000,2027-01-27,2550000
+Mainboard,2026-11-03,SFC Environmental Technologies Ltd.,2026-11-28,3034224,,
 SME,2026-11-03,Wiscon Industries Ltd.,2026-11-30,613200,2027-01-29,612600
-Mainboard,2026-11-02,EAAA India Alternatives Ltd.,2027-01-26,1081088,,
+Mainboard,2026-11-02,EAAA India Alternatives Ltd.,2026-11-27,1081073,2027-01-26,1081088
 SME,2026-10-30,Core4 Engineers Ltd.,2026-11-26,771600,2027-01-25,772800
-Mainboard,2026-10-28,Jio Platforms Ltd.,2027-01-23,36237034,,
-Mainboard,2026-10-28,Paras Healthcare Ltd.,2027-01-23,4707799,,
-Mainboard,2026-10-23,Bonfiglioli Transmissions Ltd.,2027-01-18,6478376,,
-Mainboard,2026-10-23,Sahajanand Medical Technologies Ltd.,2027-01-18,2035817,,
+Mainboard,2026-10-28,Jio Platforms Ltd.,2026-11-24,36237032,2027-01-23,36237034
+Mainboard,2026-10-28,Paras Healthcare Ltd.,2026-11-24,4707785,2027-01-23,4707799
+Mainboard,2026-10-23,Bonfiglioli Transmissions Ltd.,2026-11-19,6478336,2027-01-18,6478376
+Mainboard,2026-10-23,Sahajanand Medical Technologies Ltd.,2026-11-19,2035817,2027-01-18,2035817
 SME,2026-10-23,Shellz India Ltd.,2026-11-19,452000,2027-01-18,452800
-Mainboard,2026-10-23,Tonbo Imaging India Ltd.,2027-01-18,1824016,,
+Mainboard,2026-10-23,Tonbo Imaging India Ltd.,2026-11-19,1823997,2027-01-18,1824016
 Mainboard,2026-10-23,Zetwerk Manufacturing Business Ltd.,2026-11-19,74544110,2027-01-18,74544110
-Mainboard,2026-10-23,Zetwerk Manufacturing Businesses Ltd.,2027-01-18,74544132,,
+Mainboard,2026-10-23,Zetwerk Manufacturing Businesses Ltd.,2026-11-19,74544088,2027-01-18,74544132
 Mainboard,2026-10-22,Fusion CX Ltd.,2027-01-16,5465402,,
 SME,2026-10-22,Ravita Engineering Services Ltd.,2026-11-17,1468800,2027-01-16,1479600
 Mainboard,2026-10-21,HD Fire Protect Ltd.,2027-01-13,3932010,,
@@ -123,7 +126,7 @@ SME,2026-09-07,Phychem Technologies Ltd.,2026-12-02,384000,,
 Mainboard,2026-09-07,Purple Style Labs Ltd.,2026-12-01,2660870,,
 SME,2026-09-07,Shanti Inorganics Ltd.,2026-12-01,811200,,
 SME,2026-09-04,Complete Sports & Management India Ltd.,2026-11-30,792000,,
-Mainboard,2026-09-04,ESDS Software Solution Ltd.,2026-12-01,2517482,,
+Mainboard,2026-09-04,ESDS Software Solution Ltd.,2026-11-30,2517483,,
 SME,2026-09-04,Paluck Technologies Ltd.,2026-11-30,978000,,
 Mainboard,2026-09-04,Priority Jewels Ltd.,2026-11-30,686250,,
 SME,2026-09-03,Kwick Forensic Solutions Ltd.,2026-11-29,801600,,
@@ -135,7 +138,7 @@ Mainboard,2026-09-01,Skyways Air Services Ltd.,2026-11-25,6324000,,
 Mainboard,2026-09-01,Symbiotec Pharmalab Ltd.,2026-11-25,2662960,,
 Mainboard,2026-08-31,Augmont Enterprises Ltd.,2026-11-24,1562820,,
 Mainboard,2026-08-28,Tempsens Instruments (India) Ltd.,2026-11-22,3242502,,
-Mainboard,2026-08-26,Gaja Alternative Asset Management Ltd.,2026-11-21,5156250,,
+Mainboard,2026-08-26,Gaja Alternative Asset Management Ltd.,2026-11-21,5156256,,
 Mainboard,2026-08-25,Shankesh Jewellers Ltd.,2026-11-18,5922300,,
 Mainboard,2026-08-25,Sunshine Pictures Ltd.,2026-11-18,1175570,,
 Mainboard,2026-08-24,Horizon Industrial Parks Ltd.,2026-11-17,97312500,,
